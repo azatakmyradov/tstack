@@ -1,0 +1,4 @@
+interface:
+  display_name: "No Comments"
+  short_description: "Delete needless comments and fix the code they excused"
+  default_prompt: "Use $no-comments to clean the comments out of this change."

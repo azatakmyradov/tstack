@@ -46,7 +46,8 @@ one appears.
    smallest change that works. Fix the case that happened, not every case
    that could. If you are on the default branch, create a branch first.
 2. **Prove it.** Get proof for every change you made. See "Proof".
-3. **Get feedback.** Use the `sol-loop` skill to verify changes.
+3. **Get feedback.** Run the `no-comments` skill on the change, then use the
+   `sol-loop` skill to verify changes. See "Feedback".
 4. **File the PR** with the `file-pr` skill. Rebase onto the latest default
    branch first. Add one short line to the description that says how you proved
    the change.
@@ -78,6 +79,19 @@ reproduction, a screenshot. Use the most direct proof the change allows:
 
 When you cannot find a way to prove a change, you do not have full confidence.
 Ask the user.
+
+## Feedback
+
+Run `no-comments` first, so Sol reviews the diff after the cleanup. Its
+scope is this change's diff against the base branch.
+
+Nobody is here to approve a new type, test, or lint for a constraint
+comment, so do not add one. Delete the comment and list the constraint in
+the report.
+
+Get proof for any code `no-comments` changed before you start `sol-loop`.
+Do not rerun it for later fixes. Keep them free of comments it would
+delete.
 
 ## Merge gate
 
