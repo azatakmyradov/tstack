@@ -12,7 +12,7 @@ not.
 | `full-send` | "full send" | Takes a change to a merged PR with nobody watching: proves it, reviews it, files it, babysits it, merges it. |
 | `full-stop` | "full stop" | Same as `full-send`, but stops when the PR is ready for you to merge. |
 | `council` | "council" | Gets review from three models from different providers, and loops until they agree. |
-| `orchestrate` | "orchestrate" | Splits the work across subagents, checks what they return, and integrates it, without writing the code itself. |
+| `orchestrate` | `$orchestrate` or `/orchestrate` (manual) | Coordinates work in a named thread group, tracks decisions and dependencies, and verifies results. |
 | `sol-loop` | "sol loop" | Reviews a change with GPT Sol in a loop until both agents agree. |
 | `no-comments` | "no comments" | Sends a comment-hating subagent at the diff, deletes the comments it does not need, and fixes the code they excused. Adapted from [pstack](https://github.com/cursor/plugins/tree/main/pstack). |
 | `file-pr` | "file a PR" | Files a short PR that leads with the problem, not an inventory of changes. |
