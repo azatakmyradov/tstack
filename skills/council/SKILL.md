@@ -22,6 +22,7 @@ permanent tests on narrow fixes or UI polish when proof is provided.
   not edit files until all delegates finish the round.
 - Fix real bugs and run fresh rounds until every delegate hits `N/10` (or is
   satisfied).
+- If a delegate's quota is met, continue without it and say so in the report.
 - Fight scope creep: never add tests or helpers just to chase nits or higher
   scores. If the PR size starts to grow meaningfully from review changes, stop
   immediately and check with the user.
